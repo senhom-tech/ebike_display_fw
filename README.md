@@ -27,7 +27,7 @@ https://github.com/senhom-tech/ebike_display_fw/releases/download/<固件版本�
 gh release create C101S_AA00001_XKY_02 "C101S_AA00001_XKY_02.bin" --title "C101S_AA00001_XKY_02" --notes "更新说明"
 ```
 
-3. 到 OTA 索引仓库更新该客户对应条目：`items[].latest` 改为新版本号，`items[].url` 改为该固件下载地址，`size` / `md5` 同步填上
+3. 到 OTA 索引仓库更新该客户对应条目：`items[].latest` 改为新版本号，`items[].url` 改为该固件下载地址（GitHub 索引写 GitHub 链接，不得写 Gitee 链接），`size` / `md5` 同步填上
 4. 覆盖发布 `ota-index.json` 附件，验证固件地址与索引地址均可下载
 
 ## 镜像仓库
